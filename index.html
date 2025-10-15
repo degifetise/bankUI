@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bankInterfaces</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+<section class="balance-card">
+<h2>Current balance</h2>
+<p class="balance-amount" id="currentBalance">$0</p>
+</section>
+
+<section class="transaction-card" id="deposit">
+<h3>Deposit</h3>
+<input type="number" id="depositAmount" placeholder="enter amount"  min="0" value="0">
+
+<button id="depositBtn">Deposit</button>
+</section>
+
+<section class="transaction-card" id="withdrawal">
+
+<h3>Withdrawal</h3>
+
+<input type="number" id="withdrawalAmount" placeholder="amount" min="0" value="0">
+<button id="withdrawalBtn">Withdraw</button>
+</section>
+
+
+<div class="messageArea" id="messageArea"></div>
+
+<script src="script.js"></script>
+</main>
+</body>
+</html>

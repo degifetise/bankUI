@@ -1,0 +1,117 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+background-color: #ec0f0f07;
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+margin: 0;
+padding: 20px;
+
+}
+.container{
+overflow: hidden;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+max-width: 800px;
+width: 1000%;
+background-color: #f4f12123;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+.balance-card{
+grid-column: 1/-1;
+text-align: center;
+background-color: #4e90e2;
+color: #fff;
+padding: 25px;
+border-radius: 8px;
+margin-bottom: 12px;
+}
+.balance-amount {
+font-size: 25px;
+font-weight: bolder;
+margin: 10px 0 0;
+}
+.transaction-card{
+
+display: flex;
+gap: 15px;
+border-radius: 12px;
+background-color: #e0e0e0;
+padding: 12px;
+transition: transfrom 0.3s ease;
+flex-direction: column;
+align-items: center;
+
+}
+
+.transaction-card:hover{
+transform: translatey(-2px);
+box-shadow: 0 2px 35px rgba(0, 0, 0, 0.05);
+}
+input[type="number"] {
+padding: 15px;
+border-radius: 7px;
+border: #4e90e2 2px solid;
+width: 100%;
+appearance: none;
+font-family: 'poppins', sans-serif;
+font-size: 1.2em;
+}
+button{
+padding: 15px;
+border-radius: 6px;
+border: none;
+font-size: 22px;
+font-family: 'poppins, sans-serif';
+width: 100%;
+color: #fff;
+cursor: pointer;
+background-color: #4e90e2;
+}
+
+#depositBtn{
+background-color: #4e90e2;
+}
+
+#withdrawalBtn{
+background-color: #e26555;
+}
+button:hover{
+opacity: 0.8;
+}
+
+.messageArea{
+grid-column: 1/-1;
+padding: 15px;
+font-size: 16px;
+margin-top: 8px;
+font-weight: bold;
+text-align: center;
+}
+
+.message-area.error{
+background-color: #e0e0e0;
+color: #e26555;
+}
+
+
+.message-area.success{
+background-color: #e26555;
+color: #e0e0e0;
+}
+
+@media (max-width: 600px) {
+.container{
+grid-template-columns: 1fr;
+}
+}
